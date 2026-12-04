@@ -1,0 +1,20 @@
+{
+  "name": "quickjs_rs",
+  "package": "quickjs-rs",
+  "version": "1.0.0",
+  "title": "مكتبة quickjs_rs — مكتبة quickjs_rs للغة APL للغة APL",
+  "description": "مكتبة quickjs_rs للغة APL. كلمات عربية للغة APL تلف حزمة quickjs_rs.",
+  "entry": "quickjs_rs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "quickjs-rs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "quickjs_rs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-quickjs_rs"
+}
